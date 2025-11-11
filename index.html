@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🍲 Food Timer</h1>
+
+  <input type="text" id="foodName" placeholder="Enter food name">
+  <input type="number" id="minutes" placeholder="Minutes">
+  <button id="startButton">Start Timer</button>
+  <button id="openHistory">📜 History</button>
+
+  <div id="timerDisplay"></div>
+
+  <!-- Mini screen (popup) -->
+  <div id="historyPopup" class="popup">
+    <button id="closePopup">Close</button>
+    <h2>History</h2>
+    <div id="historyList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
